@@ -1,0 +1,9 @@
+{
+  "steps":[
+    {"en":"Sort the shapes. Select Next to begin.","hi":"आकृतियाँ पहचानें। शुरू करने के लिए आगे चुनें।"},
+    {"en":"Select the blue square.","hi":"नीला वर्ग चुनें।","target":"square"},
+    {"en":"Which shape has three sides?","hi":"किस आकृति की तीन भुजाएँ होती हैं?","answers":["Square","Triangle","Circle"],"answersHi":["वर्ग","त्रिभुज","वृत्त"],"correctOneBased":2},
+    {"en":"Select the orange circle.","hi":"नारंगी वृत्त चुनें।","target":"circle"},
+    {"en":"How many sides does a square have?","hi":"वर्ग की कितनी भुजाएँ होती हैं?","answers":["Three","Four","Five"],"answersHi":["तीन","चार","पाँच"],"correctOneBased":2}
+  ]
+}
