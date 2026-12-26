@@ -1,0 +1,9 @@
+{
+  "name":"com.hiteshgonekar.vr-training",
+  "displayName":"Unity VR Training Toolkit",
+  "version":"1.0.0-preview.1",
+  "unity":"6000.3",
+  "description":"Bilingual, step-based training with interaction gates and first-attempt scoring.",
+  "dependencies":{"com.unity.ugui":"2.0.0","com.unity.modules.jsonserialize":"1.0.0"},
+  "samples":[{"displayName":"Sorting Station","description":"English and Hindi world-space lesson","path":"Samples~/Sorting"}]
+}
